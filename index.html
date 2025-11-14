@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form testing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <a class="header__link" href="#">
+          <img class="header__logo" src="img/logo.png" alt="CO logo" />
+        </a>
+      </header>
+
+      <main class="form">
+        <!-- TOP TEXT START -->
+        <h1 class="form__title">
+          Composer Online Template development request
+        </h1>
+        <p class="form__text">
+          This survey aims to gather essential information regarding the
+          specific report requirements. Full and clear requirements help to
+          compose the most accurate estimate and minimize clarifications.
+          Please, ensure that the client who requested the template development
+          has granted access to their organization to Ascendix Technologies Inc.
+          Support user. <a href="#" aria-label="Open instructions for template development">Open instruction</a>
+        </p>
+        <!-- TOP TEXT END -->
+
+        <form action="#" id="form" class="form__body" novalidate aria-label="Template development request form">
+          <ul class="form__list">
+            <!-- INPUT TEMPLATE NAME -->
+            <li class="form__item">
+              <label for="templateName" class="form__label"
+                >Template name <span>*</span></label
+              >
+              <input
+                id="templateName"
+                type="text"
+                name="name"
+                class="form__input _req"
+                required
+                aria-required="true"
+                aria-describedby="templateName-error"
+              />
+              <span class="span" id="templateName-error" role="alert" aria-live="polite"></span>
+            </li>
+            <li class="form__item">
+              <ul class="form__row">
+                <!-- INPUT CLIENT ORG NAME -->
+                <li class="form__row-item">
+                  <label for="clientName" class="form__label"
+                    >Client Organization Name <span>*</span></label
+                  >
+                  <input
+                    id="clientName"
+                    type="text"
+                    name="name"
+                    class="form__input _req"
+                    required
+                    aria-required="true"
+                    aria-describedby="clientName-error"
+                  />
+                  <span class="span" id="clientName-error" role="alert" aria-live="polite"></span>
+                </li>
+
+                <!-- INPUT CLIENT ORG ID -->
+                <li class="form__row-item">
+                  <label for="clientId" class="form__label"
+                    >Client Organization ID <span>*</span></label
+                  >
+                  <input
+                    id="clientId"
+                    type="text"
+                    name="name"
+                    class="form__input _req"
+                    required
+                    aria-required="true"
+                    aria-describedby="clientId-error"
+                  />
+                  <span class="span" id="clientId-error" role="alert" aria-live="polite"></span>
+                </li>
+              </ul>
+            </li>
+
+            <li class="form__item">
+              <ul class="form__row form__row--radio">
+                <!-- RADIO DATABASE -->
+                <li class="form__row-item">
+                  <fieldset>
+                    <legend class="form__label">Database <span aria-label="required">*</span></legend>
+                    <div class="options" role="radiogroup" aria-required="true">
+                      <div class="options__item">
+                        <input
+                          id="sfData"
+                          checked
+                          type="radio"
+                          name="database"
+                          value="sfOption"
+                          class="options__input"
+                          required
+                          aria-required="true"
+                        />
+                        <label for="sfData" class="options__label"
+                          >Salesforce</label
+                        >
+                      </div>
+                      <div class="options__item">
+                        <input
+                          id="msData"
+                          type="radio"
+                          name="database"
+                          value="msOption"
+                          class="options__input"
+                          required
+                          aria-required="true"
+                        />
+                        <label for="msData" class="options__label"
+                          >MarketSpace</label
+                        >
+                      </div>
+                    </div>
+                  </fieldset>
+                </li>
+
+                <!-- RADIO TEMPLATE TYPE -->
+                <li class="form__row-item form__row-item--group">
+                  <fieldset>
+                    <legend class="form__label">Template type <span aria-label="required">*</span></legend>
+                    <div class="options" role="radiogroup" aria-required="true">
+                      <div class="options__item">
+                        <input
+                          id="pdfType"
+                          checked
+                          type="radio"
+                          name="tempType"
+                          value="pdfOption"
+                          class="options__input"
+                          required
+                          aria-required="true"
+                        />
+                        <label for="pdfType" class="options__label"
+                          >Printable</label
+                        >
+                      </div>
+                      <div class="options__item">
+                        <input
+                          id="emailType"
+                          type="radio"
+                          name="tempType"
+                          value="emailOption"
+                          class="options__input radioBtn"
+                          required
+                          aria-required="true"
+                        />
+                        <label for="emailType" class="options__label"
+                          >Email</label
+                        >
+                      </div>
+                      <div class="options__item">
+                        <input
+                          id="microSite"
+                          type="radio"
+                          name="tempType"
+                          value="micrositeOption"
+                          class="options__input"
+                          required
+                          aria-required="true"
+                        />
+                        <label for="microSite" class="options__label"
+                          >Microsite</label
+                        >
+                      </div>
+                    </div>
+                  </fieldset>
+                </li>
+              </ul>
+            </li>
+
+            <li class="form__item">
+              <ul class="form__row">
+                <!-- INPUT MAIN COLLECTION -->
+                <li class="form__row-item">
+                  <label for="mainCollection" class="form__label"
+                    >Main collection <span>*</span></label
+                  >
+                  <input
+                    id="mainCollection"
+                    type="text"
+                    name="name"
+                    class="form__input _req"
+                    required
+                    aria-required="true"
+                    aria-describedby="mainCollection-error"
+                  />
+                  <span class="span" id="mainCollection-error" role="alert" aria-live="polite"></span>
+                </li>
+
+                <!-- INPUT RECORD FOR TEMPLATE TESTING -->
+                <li class="form__row-item">
+                  <label for="recordName" class="form__label"
+                    >Record for template testing</label
+                  >
+                  <input
+                    id="recordName"
+                    type="text"
+                    name="name"
+                    class="form__input"
+                  />
+                </li>
+              </ul>
+            </li>
+
+            <!-- SELECT PAPER SIZE -->
+            <li class="form__item">
+              <ul class="form__row form__row--select">
+                <li class="form__row-item form__row-item--first">
+                  <label for="paperSize" class="form__label">Paper size:</label>
+                  <select id="paperSize" name="paperSize" class="select" aria-label="Select paper size">
+                    <option selected>Select Paper size</option>
+                    <option value="A4">A4</option>
+                    <option value="ledger">Ledger</option>
+                    <option value="letter">Letter</option>
+                    <option value="legal">Legal</option>
+                    <option value="statement">Statement</option>
+                    <option value="A3">A3</option>
+                    <option value="A5">A5</option>
+                    <option value="B4">B4</option>
+                    <option value="B5">B5</option>
+                  </select>
+                </li>
+
+                <!-- RADIO ORIENTATION -->
+                <li class="form__row-item form__row-item--second">
+                  <fieldset>
+                    <legend class="form__label">Orientation</legend>
+                    <div class="options" role="radiogroup">
+                    <div class="options__item">
+                      <input
+                        id="portrait"
+                        checked
+                        type="radio"
+                        name="orientation"
+                        value="portraitOption"
+                        class="options__input"
+                      />
+                      <label for="portrait" class="options__label"
+                        >Portrait</label
+                      >
+                    </div>
+                    <div class="options__item">
+                      <input
+                        id="landscape"
+                        type="radio"
+                        name="orientation"
+                        value="landscapeOption"
+                        class="options__input"
+                      />
+                      <label for="landscape" class="options__label"
+                        >Landscape</label
+                      >
+                    </div>
+                  </div>
+                </li>
+
+                <!-- SELECT TEMPLATE GROUP -->
+                <li class="form__row-item form__row-item--third">
+                  <label for="templateGroup" class="form__label">Template Group:</label>
+                  <select id="templateGroup" name="templateGroup" class="select" aria-label="Select template group">
+                    <option selected>Select Template Group</option>
+                    <option value="brochure">Brochure</option>
+                    <option value="report">Report</option>
+                    <option value="flyer">Flyer</option>
+                    <option value="proposal">Proposal</option>
+                    <option value="offeringMemorandum">
+                      Offering Memorandum
+                    </option>
+                  </select>
+                </li>
+              </ul>
+            </li>
+
+            <!-- TEXTAREA DESCRIPTION -->
+            <li class="form__item">
+              <label for="formMessage" class="form__label"
+                >Description of the request <span>*</span></label
+              >
+              <textarea
+                name="message"
+                id="formMessage"
+                class="form__input textarea _req"
+                placeholder="Describe the template requirements in detail"
+                required
+                aria-required="true"
+                aria-describedby="formMessage-error"
+              ></textarea>
+              <span class="span" id="formMessage-error" role="alert" aria-live="polite"></span>
+            </li>
+
+            <li class="form__item">
+              <ul class="form__row">
+                <!-- INPUT DATE -->
+                <li class="form__row-item">
+                  <label for="deadline" class="form__label">Deadline</label>
+                  <input
+                    id="deadline"
+                    type="date"
+                    name="name"
+                    class="form__input"
+                  />
+                </li>
+
+                <!-- INPUT ACCOUNT -->
+                <li class="form__row-item">
+                  <label for="accountEmail" class="form__label"
+                    >Account Responsible email <span>*</span></label
+                  >
+                  <input
+                    id="accountEmail"
+                    type="email"
+                    name="email"
+                    class="form__input _req _email"
+                    required
+                    aria-required="true"
+                    aria-describedby="accountEmail-error"
+                  />
+                  <span class="span" id="accountEmail-error" role="alert" aria-live="polite"></span>
+                </li>
+              </ul>
+            </li>
+
+            <li class="form__item">
+              <ul class="form__row">
+                <!-- INPUT REQUESTER EMAIL -->
+                <li class="form__row-item">
+                  <label for="requesterEmail" class="form__label"
+                    >Requester email <span>*</span></label
+                  >
+                  <input
+                    id="requesterEmail"
+                    type="email"
+                    name="email"
+                    class="form__input _req _email"
+                    required
+                    aria-required="true"
+                    aria-describedby="requesterEmail-error"
+                  />
+                  <span class="span" id="requesterEmail-error" role="alert" aria-live="polite"></span>
+                </li>
+
+                <!-- INPUT REQUEST COORDINATOR -->
+                <li class="form__row-item">
+                  <label for="coordEmail" class="form__label"
+                    >Request Coordinator email <span>*</span></label
+                  >
+                  <input
+                    id="coordEmail"
+                    type="email"
+                    name="email"
+                    class="form__input _req _email"
+                    required
+                    aria-required="true"
+                    aria-describedby="coordEmail-error"
+                  />
+                  <span class="span" id="coordEmail-error" role="alert" aria-live="polite"></span>
+                </li>
+              </ul>
+            </li>
+
+            <!-- INPUT FILE / DRAG and DROP AREA -->
+            <li class="form__item">
+              <div class="form__label form__label--grey">Attached example</div>
+              <div class="box" role="region" aria-label="Uploaded files list">
+                <ul id="files-list" aria-live="polite"></ul>
+              </div>
+
+              <div class="drag-area file file__item" role="region" aria-label="File upload area">
+                <div class="icon" aria-hidden="true">
+                  <img class="file__img" src="img/upload.png" alt="" role="presentation" />
+                </div>
+                <p class="file__title">Drag & Drop to Upload File</p>
+                <span class="file__span" aria-hidden="true">OR</span>
+                <button class="file__button" type="button" aria-label="Browse and select files to upload">Browse File</button>
+                <p class="file__text" id="file-upload-help">
+                  Up to 10 files per attempt, max file size 1 Gb
+                </p>
+                <input
+                  id="file-input"
+                  class="file__input"
+                  type="file"
+                  multiple
+                  aria-describedby="file-upload-help"
+                  aria-label="File input"
+                />
+                <!-- <div id="num-of-files">No files Choosen</div> -->
+              </div>
+            </li>
+          </ul>
+
+          <div class="form__footer">
+            <button type="submit" class="form__button" aria-label="Submit form">Send</button>
+          </div>
+        </form>
+      </main>
+
+      <section class="success hidden" role="status" aria-live="polite" aria-atomic="true">
+        <h1 class="success__title">Your template has been successfully sent</h1>
+        <p class="success__text">Thank you, we will review your request.</p>
+        <p class="success__text">
+          Please, ensure that the client who requested the template development
+          has granted access to their organization to Ascendix Technologies.
+          <a class="success__link" href="#" aria-label="Open instructions for template development">Open instruction</a>
+        </p>
+        <button class="success__button" type="button" aria-label="Return to form to send another request">
+          Send Other Request
+        </button>
+      </section>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
